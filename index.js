@@ -53,3 +53,10 @@ library.listBooks();
 library.findBook("Кайдашева сім'я");
 library.removeBook("Тіні забутих предків");
 library.listBooks();
+
+  getBookCount() {
+    console.log(`📖 У бібліотеці зараз ${this.books.length} книг(и).`);
+  }
+
+  library.getBookCount();
+
